@@ -1,0 +1,9 @@
+/Users/wangyutangdeimac/Projects/Bulky/BulkyWeb/obj/Debug/net6.0/BulkyWeb.csproj.AssemblyReference.cache
+/Users/wangyutangdeimac/Projects/Bulky/BulkyWeb/obj/Debug/net6.0/BulkyWeb.GeneratedMSBuildEditorConfig.editorconfig
+/Users/wangyutangdeimac/Projects/Bulky/BulkyWeb/obj/Debug/net6.0/BulkyWeb.AssemblyInfoInputs.cache
+/Users/wangyutangdeimac/Projects/Bulky/BulkyWeb/obj/Debug/net6.0/BulkyWeb.AssemblyInfo.cs
+/Users/wangyutangdeimac/Projects/Bulky/BulkyWeb/obj/Debug/net6.0/BulkyWeb.csproj.CoreCompileInputs.cache
+/Users/wangyutangdeimac/Projects/Bulky/BulkyWeb/obj/Debug/net6.0/BulkyWeb.MvcApplicationPartsAssemblyInfo.cache
+/Users/wangyutangdeimac/Projects/Bulky/BulkyWeb/obj/Debug/net6.0/BulkyWeb.RazorAssemblyInfo.cache
+/Users/wangyutangdeimac/Projects/Bulky/BulkyWeb/obj/Debug/net6.0/BulkyWeb.RazorAssemblyInfo.cs
+/Users/wangyutangdeimac/Projects/Bulky/BulkyWeb/obj/Debug/net6.0/rpswa.dswa.cache.json
